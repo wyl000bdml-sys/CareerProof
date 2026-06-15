@@ -1,16 +1,16 @@
 # CareerProof
 
-Turn your real experience into evidence-backed career fit.
+Agent skill + templates for turning real experience into evidence-backed career fit.
 
-Status: draft blueprint for a public, privacy-first template repository.
+CareerProof is a privacy-first agent skill and template system for building a career evidence vault, matching real project experience to job descriptions, and generating truthful resume drafts without inventing experience.
 
 ## Positioning
 
-This template is not mainly another "click-to-apply" bot. The stronger public angle is:
+CareerProof is not mainly another "click-to-apply" bot. The stronger public angle is:
 
 > A provenance-aware career evidence vault that turns resumes, slides, papers, project folders, and job descriptions into truthful, job-specific resume variants and application strategy.
 
-CareerProof helps job seekers organize their real work into a reusable evidence vault, match it against job descriptions, and generate truthful resume drafts without inventing experience.
+It ships as both a reusable agent skill under `skills/careerproof/` and a set of portable YAML/prompt templates.
 
 ## Use As An Agent Skill
 
