@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Local outputs
+outputs/
+generated_resumes/
+reports/
+logs/
+
+# Private candidate data
+private/
+*.docx
+*.pdf
+*.pptx
+*.key
+*.pages
+
+# Secrets and browser/session state
+.env
+*.secret
+secrets.*
+browser_profile/
+playwright_profile/
+cookies*
+*.sqlite
+*.db
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

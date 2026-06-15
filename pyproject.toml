@@ -1,0 +1,23 @@
+[project]
+name = "careerproof"
+version = "0.1.0"
+description = "Evidence-backed career vault templates for truthful resume tailoring."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "CareerProof contributors" }
+]
+keywords = [
+  "resume",
+  "career",
+  "job-search",
+  "evidence-vault",
+  "resume-tailoring",
+  "ats"
+]
+
+[project.urls]
+Homepage = "https://github.com/wyl000bdml-sys/CareerProof"
+Repository = "https://github.com/wyl000bdml-sys/CareerProof"
+

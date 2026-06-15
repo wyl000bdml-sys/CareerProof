@@ -1,0 +1,65 @@
+projects:
+  - id: simulation_data_platform
+    title: Automated Simulation Data Platform
+    dates: 2026
+    domain:
+      - simulation automation
+      - scientific machine learning
+    summary: Built a local pipeline that generated controlled simulation inputs and traceable metadata for downstream modeling.
+    ownership:
+      candidate_contribution: Designed and implemented the pipeline.
+      collaborators: []
+    evidence:
+      - source_type: code
+        source_ref: path/to/project
+      - source_type: report
+        source_ref: path/to/report
+    metrics:
+      - value: "10,000 samples"
+        public: true
+        context: Controlled synthetic dataset size
+      - value: "228 configurations"
+        public: true
+        context: Parameter design coverage
+    skills:
+      - Python
+      - Linux
+      - batch processing
+      - metadata tracking
+      - validation checks
+    resume_bullets:
+      - Built an automated simulation data platform that generated 10,000 controlled samples across 228 configurations with structured metadata and validation checks.
+    confidentiality:
+      level: public_summary_only
+      notes: Raw data should not be included.
+
+  - id: industrial_quality_ai
+    title: Manufacturing Quality and Failure Detection
+    dates: 2023-2025
+    domain:
+      - industrial AI
+      - computer vision
+      - quality analytics
+    summary: Developed defect-detection workflows and delivered performance metrics to an engineering team.
+    ownership:
+      candidate_contribution: Model development, evaluation, and reporting.
+      collaborators:
+        - engineering team
+    metrics:
+      - value: "96.8% 5-fold binary accuracy"
+        public: true
+        context: Validation metric
+      - value: "raw production data"
+        public: false
+        context: Confidential dataset
+    skills:
+      - computer vision
+      - transfer learning
+      - validation metrics
+      - failure detection
+    resume_bullets:
+      - Delivered confidential model performance metrics to an engineering team for downstream quality-process optimization.
+    confidentiality:
+      level: metrics_public_data_private
+      notes: Use metrics; never publish raw data or images.
+

@@ -1,0 +1,25 @@
+company: Example Company
+role: Simulation ML Engineer
+url: https://example.com/job
+job_family: scientific_ml_simulation
+must_have:
+  - Python
+  - FEM
+  - simulation automation
+  - technical documentation
+nice_to_have:
+  - C++
+  - cloud or HPC
+  - model validation
+constraints:
+  location: Remote or United States
+  sponsorship: unknown
+match_rules:
+  direct_match_threshold: 0.75
+  transferable_match_allowed: true
+  unsupported_claim_policy: exclude
+outputs:
+  - match_report
+  - tailored_resume_markdown
+  - interview_talking_points
+

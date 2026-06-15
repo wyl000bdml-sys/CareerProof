@@ -1,0 +1,24 @@
+name: Example Candidate
+headline: Scientific ML and Simulation Automation Engineer
+contact:
+  email: candidate@example.com
+  phone: "+1-000-000-0000"
+  location: City, State
+education:
+  - degree: Ph.D. in Engineering
+    institution: Example University
+    dates: Expected 2027
+    focus:
+      - scientific machine learning
+      - simulation automation
+      - reliability modeling
+target_tracks:
+  - scientific_ml_simulation
+  - reliability_degradation
+  - industrial_ai_quality
+constraints:
+  sponsorship: unknown
+  locations:
+    - United States
+  internship_availability: Summer or part-time academic year
+
