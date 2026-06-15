@@ -12,6 +12,27 @@ This template is not mainly another "click-to-apply" bot. The stronger public an
 
 CareerProof helps job seekers organize their real work into a reusable evidence vault, match it against job descriptions, and generate truthful resume drafts without inventing experience.
 
+## Use As An Agent Skill
+
+CareerProof can be used directly as a skill by copying:
+
+```text
+skills/careerproof/
+```
+
+into an agent skill directory such as:
+
+```text
+~/.codex/skills/careerproof/
+~/.claude/skills/careerproof/
+```
+
+Then ask the agent:
+
+```text
+Use $careerproof to build an evidence-backed career vault and tailor my resume to this job description.
+```
+
 ## Why this is different
 
 Popular open-source job-search tools usually fall into two buckets:
